@@ -59,10 +59,10 @@ Accept any of: product/regression PDFs, Markdown checklists, feature lists, or n
 ### Examples
 
 ```
-/run-smoke
-/run-smoke evidenceMode=screenshots
-/run-smoke modules=auth-register,onboarding evidenceMode=video
-/run-smoke scope="verify register to create-image core path"
+modules=auth-login,image-generation
+modules=auth-register,onboarding evidenceMode=video
+scope="verify register to create-image core path"
+evidenceMode=screenshots
 ```
 
 ## Bootstrap
